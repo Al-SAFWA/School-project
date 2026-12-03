@@ -1,0 +1,615 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\source\\repos\\login1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\fdgv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\fdgv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|c:\\users\\hp\\source\\repos\\login1\\login1\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\grades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\grades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\classes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\classes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\subjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\subjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\fdgv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\fdgv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\appearance settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\appearance settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\appearance settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\appearance settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\users roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\users roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\users roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\users roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\security settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\security settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\general settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\general settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\backup restore settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\backup restore settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\academic settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\academic settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\academic settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\academic settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\backup restore settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\backup restore settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\security settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\security settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\grades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\grades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\general settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\general settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\subjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\subjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\classes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\classes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|C:\\Users\\hp\\source\\repos\\login1\\login1\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB2EBEA-AA04-4B4B-92C2-9F075BF5C327}|login1\\login1.csproj|solutionrelative:login1\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Subjects.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Subjects.cs",
+              "RelativeDocumentMoniker": "login1\\Subjects.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Subjects.cs",
+              "RelativeToolTip": "login1\\Subjects.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAIAwwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-30T19:38:20.876Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Dashboard.cs",
+              "RelativeDocumentMoniker": "login1\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Dashboard.cs [Design]",
+              "RelativeToolTip": "login1\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T16:20:11.594Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Subjects.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Subjects.cs",
+              "RelativeDocumentMoniker": "login1\\Subjects.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Subjects.cs [Design]",
+              "RelativeToolTip": "login1\\Subjects.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-30T19:36:57.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Grades.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Grades.cs",
+              "RelativeDocumentMoniker": "login1\\Grades.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Grades.cs [Design]",
+              "RelativeToolTip": "login1\\Grades.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T01:22:03.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Fees.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Fees.cs",
+              "RelativeDocumentMoniker": "login1\\Fees.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Fees.cs",
+              "RelativeToolTip": "login1\\Fees.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAqwI8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-05T17:37:32.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Fees.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Fees.cs",
+              "RelativeDocumentMoniker": "login1\\Fees.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Fees.cs [Design]",
+              "RelativeToolTip": "login1\\Fees.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-05T17:31:09.412Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Attendance.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Attendance.cs",
+              "RelativeDocumentMoniker": "login1\\Attendance.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Attendance.cs [Design]",
+              "RelativeToolTip": "login1\\Attendance.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-29T18:27:11.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fdgv.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Fdgv.cs",
+              "RelativeDocumentMoniker": "login1\\Fdgv.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Fdgv.cs [Design]",
+              "RelativeToolTip": "login1\\Fdgv.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T21:04:50.616Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Classes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Classes.cs",
+              "RelativeDocumentMoniker": "login1\\Classes.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Classes.cs [Design]",
+              "RelativeToolTip": "login1\\Classes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-30T17:58:26.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Employee.cs",
+              "RelativeDocumentMoniker": "login1\\Employee.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Employee.cs [Design]",
+              "RelativeToolTip": "login1\\Employee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T18:43:04.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Fdgv.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Fdgv.cs",
+              "RelativeDocumentMoniker": "login1\\Fdgv.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Fdgv.cs",
+              "RelativeToolTip": "login1\\Fdgv.cs",
+              "ViewState": "AgIAAHIBAAAAAAAAAAAAAFgBAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T21:12:48.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Settings.cs",
+              "RelativeToolTip": "login1\\Settings.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAiwN4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T19:39:10.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Users Roles.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Users Roles.cs",
+              "RelativeDocumentMoniker": "login1\\Users Roles.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Users Roles.cs",
+              "RelativeToolTip": "login1\\Users Roles.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv14AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T16:10:36.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Settings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Settings.cs [Design]",
+              "RelativeToolTip": "login1\\Settings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T19:04:22.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Appearance Settings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Appearance Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Appearance Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Appearance Settings.cs [Design]",
+              "RelativeToolTip": "login1\\Appearance Settings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-13T15:43:05.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Appearance Settings.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Appearance Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Appearance Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Appearance Settings.cs",
+              "RelativeToolTip": "login1\\Appearance Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-13T15:48:40.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Users Roles.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Users Roles.cs",
+              "RelativeDocumentMoniker": "login1\\Users Roles.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Users Roles.cs [Design]",
+              "RelativeToolTip": "login1\\Users Roles.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T21:14:28.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Users.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Users.cs",
+              "RelativeDocumentMoniker": "login1\\Users.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Users.cs [Design]",
+              "RelativeToolTip": "login1\\Users.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-06T19:04:25.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Security Settings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Security Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Security Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Security Settings.cs [Design]",
+              "RelativeToolTip": "login1\\Security Settings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T18:00:43.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Reports.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Reports.cs",
+              "RelativeDocumentMoniker": "login1\\Reports.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Reports.cs [Design]",
+              "RelativeToolTip": "login1\\Reports.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-06T17:58:34.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "General Settings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\General Settings.cs",
+              "RelativeDocumentMoniker": "login1\\General Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\General Settings.cs [Design]",
+              "RelativeToolTip": "login1\\General Settings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T14:57:55.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Form1.cs",
+              "RelativeDocumentMoniker": "login1\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Form1.cs [Design]",
+              "RelativeToolTip": "login1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T18:42:49.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Backup Restore Settings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Backup Restore Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Backup Restore Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Backup Restore Settings.cs [Design]",
+              "RelativeToolTip": "login1\\Backup Restore Settings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T20:02:22.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Academic Settings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Academic Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Academic Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Academic Settings.cs [Design]",
+              "RelativeToolTip": "login1\\Academic Settings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T00:01:54.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Academic Settings.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Academic Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Academic Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Academic Settings.cs",
+              "RelativeToolTip": "login1\\Academic Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T02:20:06.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Backup Restore Settings.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Backup Restore Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Backup Restore Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Backup Restore Settings.cs",
+              "RelativeToolTip": "login1\\Backup Restore Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T20:13:00.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Security Settings.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Security Settings.cs",
+              "RelativeDocumentMoniker": "login1\\Security Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Security Settings.cs",
+              "RelativeToolTip": "login1\\Security Settings.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAmwAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T18:28:05.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Grades.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Grades.cs",
+              "RelativeDocumentMoniker": "login1\\Grades.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Grades.cs",
+              "RelativeToolTip": "login1\\Grades.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAawIwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T01:45:24.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Dashboard.cs",
+              "RelativeDocumentMoniker": "login1\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Dashboard.cs",
+              "RelativeToolTip": "login1\\Dashboard.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAqwHUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T16:23:41.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "General Settings.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\General Settings.cs",
+              "RelativeDocumentMoniker": "login1\\General Settings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\General Settings.cs",
+              "RelativeToolTip": "login1\\General Settings.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAvwGwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T15:10:43.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Form1.cs",
+              "RelativeDocumentMoniker": "login1\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Form1.cs",
+              "RelativeToolTip": "login1\\Form1.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T18:46:22.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "School.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\School.cs",
+              "RelativeDocumentMoniker": "login1\\School.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\School.cs",
+              "RelativeToolTip": "login1\\School.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T18:44:33.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Users.cs",
+              "RelativeDocumentMoniker": "login1\\Users.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Users.cs",
+              "RelativeToolTip": "login1\\Users.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAiwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-06T19:38:12.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Classes.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Classes.cs",
+              "RelativeDocumentMoniker": "login1\\Classes.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Classes.cs",
+              "RelativeToolTip": "login1\\Classes.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-30T18:39:23.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "School.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\School.cs",
+              "RelativeDocumentMoniker": "login1\\School.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\School.cs [Design]",
+              "RelativeToolTip": "login1\\School.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T18:43:03.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Reports.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Reports.cs",
+              "RelativeDocumentMoniker": "login1\\Reports.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Reports.cs",
+              "RelativeToolTip": "login1\\Reports.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAmwGMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-06T18:38:16.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Employee.cs",
+              "RelativeDocumentMoniker": "login1\\Employee.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Employee.cs",
+              "RelativeToolTip": "login1\\Employee.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAqwAIBAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T18:45:10.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Attendance.cs",
+              "RelativeDocumentMoniker": "login1\\Attendance.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\login1\\login1\\Attendance.cs",
+              "RelativeToolTip": "login1\\Attendance.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAqwJEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-03T22:25:03.703Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
