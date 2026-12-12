@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <!-- RollForward: يعمل على أحدث .NET مثبَّت (9/10/11) دون تغيير الهدف -->
+    <RollForward>LatestMajor</RollForward>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>School.Presentation</RootNamespace>
+    <AssemblyName>SchoolSystem</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <SatelliteResourceLanguages>ar;fr</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <!-- لا مكتبات تصميم خارجية: كل الأدوات المرئية مكتوبة محلياً في Helpers/
+       (RoundedTextBox / RoundedButton / RoundedCard / CardPanel / AccentButton)
+       السبب: ReaLTaiizor 3.8.2.1 يُنشئ التباساً في الأسماء مع System.Windows.Forms
+       (Panel/Label/Button) — حذفها يزيل أخطاء CS0104 من جذرها ويُبسّط النشر. -->
+  <ItemGroup>
+    <ProjectReference Include="..\School.Business\School.Business.csproj" />
+    <ProjectReference Include="..\School.DataAccess\School.DataAccess.csproj" />
+    <ProjectReference Include="..\School.Shared\School.Shared.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\login-background.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

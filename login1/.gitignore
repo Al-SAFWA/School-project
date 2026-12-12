@@ -1,0 +1,16 @@
+src/**/bin/
+src/**/obj/
+tests/**/bin/
+tests/**/obj/
+publish/
+artifacts/
+*.cache
+.vs/
+*.userprefs
+*.dtbcache.json
+appsettings.Local.json
+*.env
+secrets.json
+*.pfx
+*.bak
+tools/design-preview/
