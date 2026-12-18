@@ -14,3 +14,7 @@ secrets.json
 *.pfx
 *.bak
 tools/design-preview/
+
+# per-school settings - never commit (docs/00_RULES.md)
+appsettings.json
+appsettings.*.json
