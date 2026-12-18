@@ -25,10 +25,9 @@ namespace School.Business.Authorization
 
     public static class Roles
     {
-        public const string Admin = "Admin";
-        public const string Director = "Director";
+        public const string Manager = "Manager";
+        public const string Registrar = "Registrar";
         public const string Teacher = "Teacher";
-        public const string Accountant = "Accountant";
         public const string Parent = "Parent";
     }
 }

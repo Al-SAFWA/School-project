@@ -9,8 +9,6 @@
 //    مربع الاسم      (1121,304) 369×49  أبيض، حد #E0E0E0، زوايا 20
 //    مربع الكلمة     (1121,459) 370×48  نفسه
 //    زر LOGIN        (1153,554) 291×52  MidnightBlue، زوايا 20، نص #F5F5F5 Arial 11
-//    بطاقة Admin     (1049,644) 212×115 PaleTurquoise (#AFEEEE)
-//    بطاقة Registrar (1380,644) 219×115 #C0FFC0
 //    الأيقونات: User(1121,250 44×40) Lock(1121,418 39×35) SignIn(1223,567 38×29)
 //
 //  ملاحظة تقنية: الأدوات هنا كلها من WinForms + أدوات محلية (Helpers).
@@ -28,17 +26,14 @@ namespace School.Presentation.Login
         private PictureBox pictureBox1;
         private RoundedTextBox txtUsername, txtPassword;
         private RoundedButton btnLogin;
-        private RoundedCard boxAdmin, boxRegistrar;
-        private Label lblWelcome, lblUsername, lblPassword, lblAdmin, lblRegistrar;
-        private Label icUser, icLock, icSignIn, icAdmin, icRegistrar;
+        private Label lblWelcome, lblUsername, lblPassword;
+        private Label icUser, icLock, icSignIn;
 
         /// <summary>ألوان التصميم الأصلي — بالأرقام كما وردت في Form1.Designer.cs.</summary>
         private static readonly Color MidnightBlue = Color.FromArgb(25, 25, 112);      // #191970
         private static readonly Color TextDark     = Color.FromArgb(32, 34, 37);       // #202225
         private static readonly Color TextLight    = Color.FromArgb(245, 245, 245);    // #F5F5F5
         private static readonly Color PenLight     = Color.FromArgb(224, 224, 224);    // #E0E0E0
-        private static readonly Color CardAdmin    = Color.FromArgb(175, 238, 238);    // PaleTurquoise
-        private static readonly Color CardRegistrar = Color.FromArgb(192, 255, 192);   // #C0FFC0
 
         private void InitializeComponent()
         {
@@ -175,75 +170,8 @@ namespace School.Presentation.Login
                 Name = "cyberButton1"
             };
 
-            // ================= بطاقة Administrator =================
-            boxAdmin = new RoundedCard
-            {
-                Location = new Point(1049, 644),
-                Size = new Size(212, 115),
-                FillColor = CardAdmin,
-                Radius = 15,
-                Name = "cyberGroupBox1"
-            };
-            icAdmin = new Label
-            {
-                Text = "\uE77B",                                  // User
-                Font = new Font("Segoe MDL2 Assets", 32F),
-                ForeColor = MidnightBlue,
-                Location = new Point(12, 20),
-                Size = new Size(51, 54),
-                BackColor = Color.Transparent,
-                TextAlign = ContentAlignment.MiddleCenter,
-                Name = "iconPictureBox5"
-            };
-            lblAdmin = new Label
-            {
-                Text = "Administrator",
-                Location = new Point(69, 20),
-                Size = new Size(115, 22),
-                Font = new Font("Microsoft Sans Serif", 9F),
-                ForeColor = TextDark,
-                BackColor = Color.Transparent,
-                Name = "linkLabelEdit4"
-            };
-            boxAdmin.Controls.Add(icAdmin);
-            boxAdmin.Controls.Add(lblAdmin);
-
-            // ================= بطاقة Registrar =================
-            boxRegistrar = new RoundedCard
-            {
-                Location = new Point(1380, 644),
-                Size = new Size(219, 115),
-                FillColor = CardRegistrar,
-                Radius = 15,
-                Name = "cyberGroupBox2"
-            };
-            icRegistrar = new Label
-            {
-                Text = "\uE716",                                  // Users
-                Font = new Font("Segoe MDL2 Assets", 32F),
-                ForeColor = Color.Green,
-                Location = new Point(12, 20),
-                Size = new Size(52, 54),
-                BackColor = Color.Transparent,
-                TextAlign = ContentAlignment.MiddleCenter,
-                Name = "iconPictureBox6"
-            };
-            lblRegistrar = new Label
-            {
-                Text = "Registrar",
-                Location = new Point(90, 20),
-                Size = new Size(83, 22),
-                Font = new Font("Microsoft Sans Serif", 9F),
-                ForeColor = TextDark,
-                BackColor = Color.Transparent,
-                Name = "linkLabelEdit5"
-            };
-            boxRegistrar.Controls.Add(icRegistrar);
-            boxRegistrar.Controls.Add(lblRegistrar);
 
             // ================= التركيب =================
-            pnlPanel.Controls.Add(boxRegistrar);
-            pnlPanel.Controls.Add(boxAdmin);
             pnlPanel.Controls.Add(btnLogin);
             pnlPanel.Controls.Add(icSignIn);
             pnlPanel.Controls.Add(txtPassword);

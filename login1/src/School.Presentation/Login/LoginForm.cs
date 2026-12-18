@@ -28,15 +28,8 @@ namespace School.Presentation.Login
             btnLogin.Click += OnLogin;
             AcceptButton = btnLogin;
 
-            // البطاقتان تُظهران اسم المدرسة الحقيقي بدل النص الثابت في التصميم
-            boxAdmin.Click += (s, e) => FocusUser();
-            boxRegistrar.Click += (s, e) => FocusUser();
         }
 
-        private void FocusUser()
-        {
-            txtUsername.Focus();
-        }
 
         /// <summary>اسم المدرسة في عنوان النافذة (يأتي من إعدادات المدرسة في القاعدة).</summary>
         private void ApplyBranding()
