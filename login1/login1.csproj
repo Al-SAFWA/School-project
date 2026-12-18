@@ -97,12 +97,6 @@
     <Compile Include="Dashboard.Designer.cs">
       <DependentUpon>Dashboard.cs</DependentUpon>
     </Compile>
-    <Compile Include="DGV.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="DGV.Designer.cs">
-      <DependentUpon>DGV.cs</DependentUpon>
-    </Compile>
     <Compile Include="Employee.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -127,24 +121,6 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
-    <Compile Include="Form2.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Form2.Designer.cs">
-      <DependentUpon>Form2.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Form3.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Form3.Designer.cs">
-      <DependentUpon>Form3.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Form4.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Form4.Designer.cs">
-      <DependentUpon>Form4.cs</DependentUpon>
-    </Compile>
     <Compile Include="General Settings.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -164,12 +140,6 @@
     </Compile>
     <Compile Include="Reports.Designer.cs">
       <DependentUpon>Reports.cs</DependentUpon>
-    </Compile>
-    <Compile Include="School.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="School.Designer.cs">
-      <DependentUpon>School.cs</DependentUpon>
     </Compile>
     <Compile Include="Security Settings.cs">
       <SubType>Form</SubType>
@@ -219,9 +189,6 @@
     <EmbeddedResource Include="Dashboard.resx">
       <DependentUpon>Dashboard.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="DGV.resx">
-      <DependentUpon>DGV.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Employee.resx">
       <DependentUpon>Employee.cs</DependentUpon>
     </EmbeddedResource>
@@ -233,12 +200,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Form3.resx">
-      <DependentUpon>Form3.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Form4.resx">
-      <DependentUpon>Form4.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="General Settings.resx">
       <DependentUpon>General Settings.cs</DependentUpon>
@@ -258,9 +219,6 @@
     </Compile>
     <EmbeddedResource Include="Reports.resx">
       <DependentUpon>Reports.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="School.resx">
-      <DependentUpon>School.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Security Settings.resx">
       <DependentUpon>Security Settings.cs</DependentUpon>
